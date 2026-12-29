@@ -1,67 +1,37 @@
 # ¡Hola! 👋 Soy Julieta
 
-💻 Full Stack Developer
-🎓 Estudiante de la Licenciatura en Informática en la Universidad Nacional del Oeste (UNO)
-✨ Apasionada por el desarrollo frontend, la experiencia de usuario y la creación de aplicaciones web modernas.
+Full Stack Developer · Estudiante de la Licenciatura en Informática (UNO) · Formación en QA Testing.  
+Me enfoco en construir aplicaciones web mobile-first, cuidando la experiencia de usuario, la integridad de los datos y la calidad del producto.
 
 ---
 
-## 🚀 Sobre mí
+## Sobre mí
 
-Me especializo en el desarrollo de aplicaciones web utilizando tecnologías como React.js, Next.js y TypeScript.
-
-Disfruto crear interfaces intuitivas, resolver problemas, optimizar experiencias de usuario y realizar testing para garantizar aplicaciones funcionales y responsivas tanto en desktop como mobile.
-
-Me considero una persona creativa, organizada y con gran capacidad de aprendizaje. Me gusta trabajar en equipo, enfrentar nuevos desafíos y seguir creciendo profesionalmente dentro del mundo tecnológico.
+- Desarrollo aplicaciones fullstack con **React, Next.js, TypeScript, Node.js, Express, Prisma y PostgreSQL**.
+- Aplico criterios de **QA Testing** (gestión de casos y defectos en Jira/Zephyr, pruebas REST/SOAP, validación responsive en DevTools) para prevenir errores antes de llegar a producción.
+- Me gusta resolver problemas reales de negocio, documentar bien lo que construyo y trabajar en equipo.
 
 ---
 
-## 🛠️ Tecnologías y herramientas
+## Proyectos destacados
 
-### Frontend
-
-* React.js
-* Next.js
-* TypeScript
-* JavaScript
-* Tailwind CSS
-* HTML5
-* CSS3
-
-### Otras tecnologías
-
-* REST APIs
-* Stripe Integration
-* Git & GitHub
+- **PetCare** — Plataforma fullstack para clínicas veterinarias (turnos online, carnet de vacunación digital, historial clínico, roles `CLIENT` / `VET` / `ADMIN`, recuperación de contraseña y notificaciones por correo).  
+  🔗 Demo: https://petcare-frontend-sigma.vercel.app/
+- **GastroFlow** — Aplicación web de gestión y reservas para restaurantes (flujos operativos, dashboards y pagos con Stripe).
 
 ---
 
-## 📌 Proyecto destacado
-
-### GastroFlow
-
-Aplicación web de gestión para restaurantes desarrollada en equipo.
-
-🔹 Funcionalidades implementadas:
-
-* Sistema de login
-* Dashboard de cajero
-* Dashboard de cocina
-* Pasarela de suscripcion
-* Integración de pagos con Stripe
-* Testing responsive para desktop y mobile
-
-🛠️ Tecnologías utilizadas:
-React.js • Next.js • TypeScript • Tailwind CSS
+## Stack principal
+- **Frontend:** React, Next.js, TypeScript, Vite, Tailwind CSS, HTML5, CSS3
+- **Backend & DB:** Node.js, Express, NestJS, Prisma, TypeORM, PostgreSQL (Neon), REST APIs
+- **Calidad & herramientas:** Git, GitHub, Vercel, Render, Jira, Zephyr, Figma
 
 ---
 
-## 📫 Contacto
+## Contacto
 
 📧 Email: purvesjulieta11@gmail.com
 
-💼 LinkedIn: www.linkedin.com/in/julieta-purves
+💼 LinkedIn: https://www.linkedin.com/in/julieta-purves
 
----
 
-⭐ Actualmente buscando oportunidades como Frontend Developer, Full Stack Developer y roles orientados a UX/UI y QA.
